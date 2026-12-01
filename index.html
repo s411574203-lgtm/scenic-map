@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="收藏台灣與世界各地值得慢慢欣賞的私房美景，規劃下一趟風景旅行。">
+  <meta name="theme-color" content="#2d5a27">
+  <title>私房美景地圖｜收藏每一處值得停留的風景</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="私房美景地圖首頁">
+      <span class="brand-mark" aria-hidden="true">✳</span>
+      <span>私房美景地圖</span>
+    </a>
+    <nav class="main-nav" aria-label="主要導覽">
+      <a href="#discover">探索美景</a>
+      <a href="#about">關於本站</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">SCENIC MAP · FIND YOUR QUIET PLACE</p>
+        <h1 id="hero-title">把沿途的美景，<br>收藏成自己的地圖。</h1>
+        <p class="hero-description">從山巒、海岸到藏在巷弄裡的風景，<br class="desktop-break">找一個值得你放慢腳步的地方。</p>
+        <a class="primary-button" href="#discover">開始探索 <span aria-hidden="true">↘</span></a>
+      </div>
+      <div class="hero-note" aria-hidden="true">
+        <span class="hero-note-line"></span>
+        <span>TAIWAN & THE WORLD</span>
+      </div>
+    </section>
+
+    <section class="discover section-wrap" id="discover" aria-labelledby="discover-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR NEXT VIEW IS HERE</p>
+          <h2 id="discover-title">探索風景</h2>
+          <p class="section-description">不必走得很遠，也能遇見令人難忘的景色。</p>
+        </div>
+        <span class="result-count" id="result-count">03 個景點</span>
+      </div>
+
+      <div class="explore-tools">
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <span class="visually-hidden">搜尋景點</span>
+          <input id="scenic-search" type="search" placeholder="搜尋景點名稱或關鍵字…" autocomplete="off">
+        </label>
+        <div class="category-list" role="group" aria-label="依景色分類">
+          <button class="category-chip is-active" type="button" data-category="all" aria-pressed="true">全部</button>
+          <button class="category-chip" type="button" data-category="山景" aria-pressed="false">山景</button>
+          <button class="category-chip" type="button" data-category="海景" aria-pressed="false">海景</button>
+          <button class="category-chip" type="button" data-category="夜景" aria-pressed="false">夜景</button>
+          <button class="category-chip" type="button" data-category="秘境" aria-pressed="false">秘境</button>
+        </div>
+      </div>
+
+      <!-- 示範卡片：新增正式景點時，請將卡片連結至 pages/ 下的對應內頁。 -->
+      <div class="scenic-grid" id="scenic-grid">
+        <a class="scenic-card" href="pages/yangmingshan-qingtiangang.html" data-category="山景 秘境" data-search="陽明山 擎天崗 草原 山景 秘境 台北 日出 星空 牛群">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=1000&q=85" alt="綠意山丘與開闊草原的自然景色" loading="lazy">
+            <span class="image-label">台北・正式收錄</span>
+          </div>
+          <div class="card-content">
+            <div class="card-meta"><span>山景・秘境</span><span>01 / 03</span></div>
+            <h3>陽明山・擎天崗</h3>
+            <p>廣闊的大草原與連綿山陵，清晨看日出、傍晚賞星空，也有機會看見牛群漫步。</p>
+            <span class="card-hint">閱讀景點介紹 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+
+        <article class="scenic-card" data-category="夜景 秘境" data-search="九份 山城 夜景 秘境 新北">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85" alt="山城建築與夜色燈火的景象" loading="lazy">
+            <span class="image-label">新北・示範景點</span>
+          </div>
+          <div class="card-content">
+            <div class="card-meta"><span>夜景・秘境</span><span>02 / 03</span></div>
+            <h3>九份山城</h3>
+            <p>沿著山坡拾級而上，在巷弄與燈火之間，收藏一段帶著懷舊氣息的夜色。</p>
+            <span class="card-hint">景點介紹即將收錄 <span aria-hidden="true">↗</span></span>
+          </div>
+        </article>
+
+        <article class="scenic-card" data-category="海景" data-search="花蓮 七星潭 海景 海岸 太平洋">
+          <div class="card-image-wrap">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85" alt="海岸線與藍色海洋的風景" loading="lazy">
+            <span class="image-label">花蓮・示範景點</span>
+          </div>
+          <div class="card-content">
+            <div class="card-meta"><span>海景</span><span>03 / 03</span></div>
+            <h3>花蓮・七星潭</h3>
+            <p>面向太平洋的開闊海岸，聽浪潮一遍遍靠近，讓旅程留一點空白給自己。</p>
+            <span class="card-hint">景點介紹即將收錄 <span aria-hidden="true">↗</span></span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>找不到符合條件的景點，試試其他關鍵字或分類吧。</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-inner">
+        <p class="eyebrow">A MAP MADE OF MOMENTS</p>
+        <h2>每一處風景，<br>都值得好好記下來。</h2>
+        <p>這裡是一份持續累積的美景清單。未來將逐步加入景點故事、推薦拍照時間與交通資訊，讓每一次出發都有方向。</p>
+      </div>
+      <span class="about-decoration" aria-hidden="true">✳</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span>私房美景地圖</span></a>
+    <p>把喜歡的風景，留給下一次出發。</p>
+    <span class="copyright">© 2026 Scenic Map</span>
+  </footer>
+
+  <script>
+    // 首頁示範卡片的即時搜尋與分類篩選。
+    const searchInput = document.querySelector('#scenic-search');
+    const categoryButtons = document.querySelectorAll('.category-chip');
+    const cards = [...document.querySelectorAll('.scenic-card')];
+    const resultCount = document.querySelector('#result-count');
+    const emptyState = document.querySelector('#empty-state');
+    let activeCategory = 'all';
+
+    function filterCards() {
+      const keyword = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+
+      cards.forEach((card) => {
+        const categories = card.dataset.category.split(' ');
+        const matchesCategory = activeCategory === 'all' || categories.includes(activeCategory);
+        const matchesKeyword = card.dataset.search.toLowerCase().includes(keyword)
+          || card.textContent.toLowerCase().includes(keyword);
+        const visible = matchesCategory && matchesKeyword;
+        card.hidden = !visible;
+        if (visible) visibleCount += 1;
+      });
+
+      resultCount.textContent = `${String(visibleCount).padStart(2, '0')} 個景點`;
+      emptyState.hidden = visibleCount !== 0;
+    }
+
+    searchInput.addEventListener('input', filterCards);
+    categoryButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        activeCategory = button.dataset.category;
+        categoryButtons.forEach((item) => {
+          const selected = item === button;
+          item.classList.toggle('is-active', selected);
+          item.setAttribute('aria-pressed', String(selected));
+        });
+        filterCards();
+      });
+    });
+  </script>
+</body>
+</html>
